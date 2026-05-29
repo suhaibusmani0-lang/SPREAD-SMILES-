@@ -1,4 +1,4 @@
-document.title = "spread smiles foundation";
+document.title = "Xen Motors Inc.";
 import React from "react";
 import ReactDOM from "react-dom/client";
 import "@/index.css";
